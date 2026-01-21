@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/**/*.ts",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/slack",
+      "dest": "/api/slack.ts"
+    }
+  ],
+  "env": {
+    "SLACK_BOT_TOKEN": "@slack-bot-token",
+    "SLACK_SIGNING_SECRET": "@slack-signing-secret",
+    "RIPPLING_API_KEY": "@rippling-api-key",
+    "ANTHROPIC_API_KEY": "@anthropic-api-key"
+  }
+}
